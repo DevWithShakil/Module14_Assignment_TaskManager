@@ -9,7 +9,7 @@
   2. **tasks**
      - Columns: `id`, `user_id`, `title`, `description`, `status`, `created_at`
 
-## Relationship
+## 🔗 Relationship
 
 - One-to-Many (`1:N`) relationship between **users** and **tasks**.
 - One user can have multiple tasks.
@@ -27,7 +27,7 @@
 | 2   | Nadia Rahman       | nadia@example.com  | 2025-09-29 10:06:19 |
 | 3   | Mahmud Shakil Khan | shakil@example.com | 2025-09-29 10:06:19 |
 
-## Sample Tasks
+## ✅ Sample Tasks
 
 | id  | user_id | title                   | description                   | status      | created_at          |
 | --- | ------- | ----------------------- | ----------------------------- | ----------- | ------------------- |
@@ -41,7 +41,7 @@
 
 ---
 
-## SQL Queries
+## 🔍 SQL Queries
 
 ### 1. Select all tasks
 
@@ -101,7 +101,7 @@ RIGHT JOIN tasks t ON u.id = t.user_id;
 
 ---
 
-## Export & Import
+## 📂 Export & Import
 
 - **Export**:  
   Used `pg_dump` in **Plain format** to generate `task_manager.sql`.
@@ -114,7 +114,7 @@ RIGHT JOIN tasks t ON u.id = t.user_id;
 
 ---
 
-## Summary
+## 📝 Summary
 
 In this assignment:
 
